@@ -1,0 +1,134 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg,#1168cb,#c3fc25);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-container{
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    width:300px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.logo{
+    margin-bottom:20px;
+}
+
+.login-form input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.login-form button{
+    width:100%;
+    padding:10px;
+    background:#2575fc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.login-form button:hover{
+    background:#1a5edb;
+}
+
+.links{
+    margin-top:15px;
+    font-size:14px;
+}
+
+.links a{
+    text-decoration:none;
+    color:#2575fc;
+}
+
+.links a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:600px){
+
+.login-container{
+    width:90%;
+    padding:30px;
+}
+
+}
+
+.selection-buttons{
+display:flex;
+gap:15px;
+justify-content:center;
+}
+
+.selection-buttons button{
+padding:10px 20px;
+border:none;
+background:#2575fc;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.selection-buttons button:hover{
+background:#1a5edb;
+}
+
+
+
+.otp-box{
+display:flex;
+justify-content:center;
+gap:10px;
+margin:20px 0;
+}
+
+.otp-box input{
+width:40px;
+height:40px;
+text-align:center;
+font-size:18px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.verify-btn{
+width:50%;
+padding:10px;
+background:#2575fc;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.success p{
+margin:20px 0;
+font-size:16px;
+}
+
+.success button{
+padding:10px 20px;
+background:#2575fc;;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.success button:hover{
+background:#2575fc;;
+}
